@@ -7,12 +7,23 @@ Select the connector which each set of conditions will evaluate and perform acti
 The primary key is used to uniquely identify each row/object. For example, you may want to select use the users.csv connector and the username column as the primary key.
 #### Secondary Data Sources
 If you want to perform actions on another connector, or add additional data to each row/object, then you can add an additional connector here.\
-For example, if you have multiple CSV files for your user data, you could add each and the use column data from each one, so long as they each have a column which can be used to join it to the **primary key**. This is similar to an SQL table join.
+For example, if you have multiple CSV files for your user data, you could add each and the use column data from each one, so long as they each have a column which can be used to join it to the **primary key**. This is similar to an SQL table join. Example:
+
+![image](https://github.com/mattkrins/cdapp/assets/2367602/3558413b-3973-4f62-8746-79e78ca35842)
+
 #### Entry Display Name
 Not required, but can be helpful identify each row/object in the interface.
 #### Enabled/Disabled
 Enables rule to be run via the dashboard and via schedules.
 
 ## Conditions
+All conditions will be evaluated and must be true for actions to be executed.\
+For example, to run a rule on a specific group of users in your CSV, you may add the following condition:
+
+![image](https://github.com/mattkrins/cdapp/assets/2367602/265d5fd9-8448-453c-9a2d-39510008e20e)
+![image](https://github.com/mattkrins/cdapp/assets/2367602/0838a90a-273c-4a29-b25a-d1f3b76988ff)
+![image](https://github.com/mattkrins/cdapp/assets/2367602/8820e105-ab00-4d5e-934e-c0bf43edcf98)
+
+Some conditions are only available to specific connectors. For example, security groups for LDAP objects.
 
 ## Actions
