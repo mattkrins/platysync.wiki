@@ -29,7 +29,7 @@ Some conditions are only available to specific connectors. For example, security
 ## Actions
 You can perform a single or a number of actions for each row/object once all conditions are met.\
 Move files, copy folders, print templated PDF documents, etc.\
-You may need to use the 'build data template' action to alter data or combine data before running further actions.
+You may need to use the 'build data template' action to perform advanced data alterations before running further actions.
 
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/a5a193b6-463f-4039-a72c-698c982865fe)
 
