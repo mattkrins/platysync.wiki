@@ -16,3 +16,8 @@ CDAPP was primarily developed in Typescript with the following frameworks and li
 * Fastify
 * Handlebars
 * Sequelize
+
+## Example Use-cases
+* Automate creation and management of Active Directory users from source-of-truth CSV documents.
+* Bulk print documents based a PDF template for each user of an Active Directory security group.
+* Move files or folders around for each row in a CSV document.
