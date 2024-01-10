@@ -10,7 +10,7 @@ _Note: this project has not been tested in a Linux or Mac environment, only **Wi
 
 If you do not already have a [node](https://nodejs.org) environment configured, head over to [download](https://nodejs.org/en/download) page and install the latest version (including [npm](https://nodejs.org/en/learn/getting-started/an-introduction-to-the-npm-package-manager)).
 
-CDAPP was created on `node version 18`.
+CDAPP was created on `node version 18` but will likely work on newer versions.
 
 Clone or download the [main](https://github.com/mattkrins/cdapp) branch of the  repository and using terminal in the root folder run:
 ```bash
