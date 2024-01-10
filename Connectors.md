@@ -37,7 +37,7 @@ Location of the document on the local file system. Examples:
 ## PROXY
 Some connectors or rule actions may require access to internet resources.\
 This connector enables cdapp to run behind a corporate proxy when accessing the internet. Does not yet support https, certificates or any other advanced authentication settings.
-**The STMC connector is the only internet resource currently available which may use this.**
+**The [STMC connector](https://github.com/mattkrins/cdapp/wiki/Connectors#stmc) is the only internet resource currently available which may use this.**
 #### Target URL
 The proxy server URL. Examples:
 * http://proxy.server:8080
