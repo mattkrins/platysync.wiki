@@ -1,1 +1,1 @@
-# [About](https://github.com/mattkrins/cdapp/wiki/About-CDAPP)
+## [About](https://github.com/mattkrins/cdapp/wiki/About-CDAPP)
