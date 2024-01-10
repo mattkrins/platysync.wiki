@@ -24,6 +24,9 @@ For example, to run a rule on a specific group of users in your CSV, you may add
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/0838a90a-273c-4a29-b25a-d1f3b76988ff)
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/8820e105-ab00-4d5e-934e-c0bf43edcf98)
 
-Some conditions are only available to specific connectors. For example, security groups for LDAP objects.
+Some conditions are only available to specific connectors. For example, security groups for LDAP users.
 
 ## Actions
+You can perform a single or a number of actions for each row/object once all conditions are met.\
+Move files, copy folders, print templated PDF documents, etc.\
+Some actions are only available to specific connectors. For example, creating users in LDAP directories.
