@@ -7,4 +7,4 @@ You can specify a single or many rules to run on the schedule.
 Leave this field empty to run all rules on the schema.
 #### Schedule/Monitor
 **Schedule** uses CRON expressions. Use an [online generator](http://www.cronmaker.com/) if needed.\
-**Monitor** watches a file for changes. The schedule will be run when a file change is detected.
+**Monitor** watches the file path for changes. The schedule will be run when a file change is detected.
