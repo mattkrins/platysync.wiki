@@ -17,7 +17,7 @@ Not required, but can be helpful identify each row/object in the interface.
 Enables rule to be run via the dashboard and via schedules.
 
 ## Conditions
-All conditions will be evaluated and must be true for actions to be executed.\
+All [conditions](https://github.com/mattkrins/cdapp/wiki/Connectors) will be evaluated and must be true for actions to be executed.\
 For example, to run a rule on a specific group of users in your CSV, you may add the following condition:
 
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/265d5fd9-8448-453c-9a2d-39510008e20e)
