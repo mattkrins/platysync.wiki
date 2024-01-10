@@ -3,7 +3,7 @@ Rules iterate over the data provided by connectors. Each row/object/etc is will 
 
 ## Settings
 #### Primary Data Source & Primary Key
-Select the connector which each set of conditions will evaluate and perform actions for.\
+Select the [connector](https://github.com/mattkrins/cdapp/wiki/Connectors) which each set of conditions will evaluate and perform actions for.\
 The primary key is used to uniquely identify each row/object. For example, you may want to select use the users.csv connector and the username column as the primary key.
 #### Secondary Data Sources
 If you want to perform actions on another connector, or add additional data to each row/object, then you can add an additional connector here.\
@@ -17,7 +17,7 @@ Not required, but can be helpful identify each row/object in the interface.
 Enables rule to be run via the dashboard and via schedules.
 
 ## Conditions
-All [conditions](https://github.com/mattkrins/cdapp/wiki/Connectors) will be evaluated and must be true for actions to be executed.\
+All conditions will be evaluated and must be true for actions to be executed.\
 For example, to run a rule on a specific group of users in your CSV, you may add the following condition:
 
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/265d5fd9-8448-453c-9a2d-39510008e20e)
