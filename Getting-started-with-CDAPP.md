@@ -40,4 +40,4 @@ Configure the username and password for the initial administrator / default acco
 
 The CDAPP application is now configured and ready for use. General application settings can be found on the settings tab under dashboard.
 
-Next up, learn how to create an application schema.
+Next up, learn how to create an application (schema)[https://github.com/mattkrins/cdapp/wiki/Schemas].
