@@ -3,7 +3,7 @@ Templates are used to build dynamic paths, names, strings, etc. based on the cur
 CDAPP uses the [Handlebars](https://handlebarsjs.com/guide/) templating language, and as such any helpers and logic which is provided by default by Handlebars will be available in CDAPP templates.
 
 ### Custom Helpers
-CDAPP provides a number of pre-built custom helpers which can be used.\
+CDAPP provides a number of pre-built custom helpers which can be used.
 * **upper**: {{upper 'HELLO world'}} > **HELLO WORLD**
 * **lower**: {{lower 'HELLO world'}} > **hello world**
 * **title**: {{title 'HELLO world'}} > **Hello World**
