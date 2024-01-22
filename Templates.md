@@ -15,8 +15,7 @@ CDAPP provides a number of pre-built custom helpers which can be used.
 * **rand**: {{rand 1 9}} > **5**
 * **special**: {{special}} > **%** _(random character from: !?$%&*)> )_
 * **word**: {{word}} > **bread** _(random word from the [dictionary](https://github.com/mattkrins/cdapp/blob/main/modules/dictionary.js))_
+* **escape**: {{escape '& <'}} > **\&amp; \&lt**
 
 ### Note
-Handlebar templates are automatically [HTML-escaped](https://handlebarsjs.com/guide/expressions.html#html-escaping). This means if you use a special characters such as & <, etc. they will be transformed into \&amp; \&lt; etc.\
-To prevent HTML-escaping, use will need to use triple stashes. For example: {{{connector.header}}}.\
-For the same reason, be careful when constructing paths which use \ as this character is used to escape other characters.
+Handlebar template [HTML-escaping](https://handlebarsjs.com/guide/expressions.html#html-escaping) has been disabled by default. If you wish to escape HTML to transform special characters such as & <, etc. into \&amp; \&lt; etc, then you will need to use the [escape](https://github.com/mattkrins/cdapp/wiki/Templates/_edit#custom-helpers) custom helper.
