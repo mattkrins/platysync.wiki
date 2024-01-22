@@ -18,4 +18,5 @@ CDAPP provides a number of pre-built custom helpers which can be used.
 
 ### Note
 Handlebar templates are automatically [HTML-escaped](https://handlebarsjs.com/guide/expressions.html#html-escaping). This means if you use a special characters such as & <, etc. they will be transformed into \&amp; \&lt; etc.\
-To prevent HTML-escaping, use will need to use triple stashes. For example: {{{connector.header}}}
+To prevent HTML-escaping, use will need to use triple stashes. For example: {{{connector.header}}}.\
+For the same reason, be careful when constructing paths which use \ as this character is used to escape other characters.
