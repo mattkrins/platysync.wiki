@@ -18,4 +18,4 @@ CDAPP provides a number of pre-built custom helpers which can be used.
 * **escape**: {{escape '& <'}} > **\&amp; \&lt**
 
 ### Note
-Handlebar template [HTML-escaping](https://handlebarsjs.com/guide/expressions.html#html-escaping) has been disabled by default. If you wish to escape HTML to transform special characters such as & <, etc. into \&amp; \&lt; etc, then you will need to use the [escape](https://github.com/mattkrins/cdapp/wiki/Templates/_edit#custom-helpers) custom helper.
+Handlebar template [HTML-escaping](https://handlebarsjs.com/guide/expressions.html#html-escaping) has been **disabled** by default. If you wish to escape HTML to transform special characters such as & <, etc. into \&amp; \&lt; etc, then you will need to use the [escape](https://github.com/mattkrins/cdapp/wiki/Templates/_edit#custom-helpers) custom helper.
