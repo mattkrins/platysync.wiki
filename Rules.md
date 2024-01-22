@@ -27,9 +27,14 @@ For example, to run a rule on a specific group of users in your CSV, you may add
 Some conditions are only available to specific connectors. For example, security groups for LDAP users.
 
 ## Actions
-You can perform a single or a number of actions for each row/object once all conditions are met.\
-Move files, copy folders, print templated PDF documents, etc.\
-You may need to use the 'build data template' action to perform advanced data alterations before running further actions.
+Once all rule conditions are met, you can perform a one or many actions when:
+* The rule initially runs: Run once
+* For each row/object: Run iteratively for each row/object that met the conditions of the rule
+* The rule is about to finish: Run once
+
+Actions can move files, copy folders, print templated PDF documents, etc.\
+For actions which run each row/object you can use the [templating](https://github.com/mattkrins/cdapp/wiki/Templates) system to construct dynamic strings.\
+You can also use the 'build data template' action to perform advanced data alterations before running actions further down the queue.
 
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/a5a193b6-463f-4039-a72c-698c982865fe)
 
