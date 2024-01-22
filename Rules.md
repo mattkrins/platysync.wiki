@@ -32,6 +32,9 @@ Once all rule conditions are met, you can perform a one or many actions when:
 * For each row/object: Run iteratively for each row/object that met the conditions of the rule
 * The rule is about to finish: Run once
 
+![image](https://github.com/mattkrins/cdapp/assets/2367602/c9c0b404-bd6c-4c1c-8f00-49a197f5820d)
+
+
 Actions can move files, copy folders, print templated PDF documents, etc.\
 For actions which run each row/object you can use the [templating](https://github.com/mattkrins/cdapp/wiki/Templates) system to construct dynamic strings.\
 You can also use the 'build data template' action to perform advanced data alterations before running actions further down the queue.
