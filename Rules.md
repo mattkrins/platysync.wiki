@@ -14,7 +14,8 @@ For example, if you have multiple CSV files for your user data, you could add ea
 #### Entry Display Name
 Not required, but can be helpful identify each row/object in the interface. Defaults to the primary key.
 #### Enabled/Disabled
-Enables rule to be run via the dashboard and via schedules.
+Enables rule to be run via the dashboard and via schedules.\
+Before you enable a rule, ensure you have thoroughly tested it manually using the run button on the rules page.
 
 ## Conditions
 All conditions will be evaluated and must be true for actions to be executed.\
