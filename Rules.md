@@ -12,7 +12,7 @@ For example, if you have multiple CSV files for your user data, you could add ea
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/3558413b-3973-4f62-8746-79e78ca35842)
 
 #### Entry Display Name
-Not required, but can be helpful identify each row/object in the interface.
+Not required, but can be helpful identify each row/object in the interface. Defaults to the primary key.
 #### Enabled/Disabled
 Enables rule to be run via the dashboard and via schedules.
 
