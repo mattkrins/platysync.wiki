@@ -3,7 +3,7 @@ Templates are used to build dynamic paths, names, strings, etc. based on the cur
 CDAPP uses the [Handlebars](https://handlebarsjs.com/guide/) templating language, and as such any helpers and logic which is provided by Handlebars will be available in CDAPP templates.
 
 ### Note
-Handlebar template [HTML-escaping](https://handlebarsjs.com/guide/expressions.html#html-escaping) has been **disabled** by default. If you wish to escape HTML to transform special characters such as & <, etc. into \&amp; \&lt; etc, then you will need to use the [$escape](https://github.com/mattkrins/cdapp/wiki/Templates/_edit#custom-helpers) custom helper.\
+Handlebar template [HTML-escaping](https://handlebarsjs.com/guide/expressions.html#html-escaping) has been **disabled** by default. If you wish to escape HTML to transform special characters such as & <, etc. into \&amp; \&lt; etc, then you will need to use the [$escape](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers) custom helper.\
 _* Schemas prior to 0.5 do not use the $ in front._
 
 ### Custom Helpers
