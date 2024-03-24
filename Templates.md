@@ -37,5 +37,5 @@ CDAPP provides a number of pre-built custom helpers which can be used. Examples 
 
 ### Examples
 * Generate a user password\
-**Template**: {{$word}}{{$rand 1 9}}{{$cap (word)}}{{$special}}\
+**Template**: {{$word}}{{$rand 1 9}}{{$cap ($word)}}{{$special}}\
 **Outputs**: hello5What$, this2Cat&, blue9Tame#
