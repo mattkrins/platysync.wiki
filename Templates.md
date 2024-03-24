@@ -20,7 +20,7 @@ CDAPP provides a number of pre-built custom helpers which can be used. Examples 
 * **inc**: _Increments a numeric value by 1._\
 {{inc '2'}} > **3**
 * **grad**: _Converts a numeric value to a graduation year._\
-{{grad '7' (y=12)}} > **2029** _(if run in 2024)_
+{{grad '7'}} > **2029** _(if run in 2024)_
 * **find**: _Searches for the substring. Returns true if found, false otherwise._\
 {{find 'haystack' 'needle'}} > **false**
 * **rand**: _Generates a random integer between the specified range (inclusive)._\
