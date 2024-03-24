@@ -32,6 +32,8 @@ CDAPP provides a number of pre-built custom helpers which can be used. Examples 
 {{$word}} > **bread**
 * **$escape**: _Escapes special characters in the input string._\
 {{$escape '& <'}} > **\&amp; \&lt**
+* **$dir**: _Prints working directory of cdapp._\
+{{$dir}} > **C:\Users\user\AppData\Roaming\cdapp**
 
 ### Examples
 * Generate a user password\
