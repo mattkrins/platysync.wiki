@@ -39,3 +39,12 @@ CDAPP provides a number of pre-built custom helpers which can be used. Examples 
 * Generate a user password\
 **Template**: {{$word}}{{$rand 1 9}}{{$cap ($word)}}{{$special}}\
 **Outputs**: hello5What$, this2Cat&, blue9Tame#
+
+### PDF Templates
+Similar to CDAPP templates, when using the Write PDF action, PDFs can be generated and filled using templates.\
+PDF templates utilize the Adobe [Form](https://helpx.adobe.com/au/sign/using/create-forms-with-acrobat.html) system.\
+To dynamically enter data from your entry/connector, create a new form field and set the name to the template needed.\
+![image](https://github.com/mattkrins/cdapp/assets/2367602/a772e82a-5d63-44a8-b672-2ab8453d6a02)
+![image](https://github.com/mattkrins/cdapp/assets/2367602/c32958b2-1e3e-439c-9723-573fcca3e1b6)
+
+
