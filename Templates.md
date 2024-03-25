@@ -5,9 +5,9 @@ Most fields, such as in the conditions builder & various actions you will see th
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/225ce252-85ed-491b-ab0e-0d21f1489e68)\
 This icon denotes the field can use the templating language. Clicking on the icon will open the [Template Explorer](https://github.com/mattkrins/cdapp/wiki/Templates#template-explorer).
 
-### Note
-Handlebar template [HTML-escaping](https://handlebarsjs.com/guide/expressions.html#html-escaping) has been **disabled** by default. If you wish to escape HTML to transform special characters such as & <, etc. into \&amp; \&lt; etc, then you will need to use the [$escape](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers) custom helper.\
-_* Schemas prior to 0.5 do not have the $ in front._
+### Notes
+* Handlebar template [HTML-escaping](https://handlebarsjs.com/guide/expressions.html#html-escaping) has been **disabled** by default. If you wish to escape HTML to transform special characters such as & <, etc. into \&amp; \&lt; etc, then you will need to use the [$escape](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers) custom helper.
+* Schemas prior to 0.5 do not have the $ in front.
 
 ### Custom Helpers
 CDAPP provides a number of pre-built custom helpers which can be used. Examples provided.
