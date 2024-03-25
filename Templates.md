@@ -53,7 +53,7 @@ To dynamically enter data from your entry/connector, create a new form field and
 ### Template Explorer
 The Template Explorer helps build template strings showing data available to use from [connectors](https://github.com/mattkrins/cdapp/wiki/Connectors), files, [actions](https://github.com/mattkrins/cdapp/wiki/Rules#actions) and [helpers](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers).\
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/28fd275a-e889-4bf9-b95d-3456f32c317d)\
-Only connectors which have been added to the rule are available for use. If you do not see the connector you need, you may need to [add it](https://github.com/mattkrins/cdapp/wiki/Rules#settings).\
+Only connectors which have been added to the rule will be shown. If you do not see the connector you need, you may need to [add it](https://github.com/mattkrins/cdapp/wiki/Rules#settings).\
 Selecting a connector will show the headers/columns available for use. Select one insert into the field:\
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/dc98b357-9315-409c-82d5-3d0f24a41330) 
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/fa3f2969-e30e-468c-805c-3fd7e1a8a6d8)\
