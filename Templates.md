@@ -1,6 +1,9 @@
 ## About
 Templates are used to build dynamic paths, names, strings, etc. based on the current [connector](https://github.com/mattkrins/cdapp/wiki/Connectors) being consumed.\
-CDAPP uses the [Handlebars](https://handlebarsjs.com/guide/) templating language, and as such any helpers and logic which is provided by Handlebars will be available in CDAPP templates.
+CDAPP uses the [Handlebars](https://handlebarsjs.com/guide/) templating language, and as such any helpers and logic which is provided by Handlebars will be available in CDAPP templates.\
+Most fields, such as in the conditions builder & various actions you will see the following icon:\
+![image](https://github.com/mattkrins/cdapp/assets/2367602/225ce252-85ed-491b-ab0e-0d21f1489e68)\
+This icon denotes the field can use the templating language. Clicking on the icon will open the [Template Explorer](https://github.com/mattkrins/cdapp/wiki/Templates#template-explorer).
 
 ### Note
 Handlebar template [HTML-escaping](https://handlebarsjs.com/guide/expressions.html#html-escaping) has been **disabled** by default. If you wish to escape HTML to transform special characters such as & <, etc. into \&amp; \&lt; etc, then you will need to use the [$escape](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers) custom helper.\
@@ -47,4 +50,14 @@ To dynamically enter data from your entry/connector, create a new form field and
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/a772e82a-5d63-44a8-b672-2ab8453d6a02)
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/c32958b2-1e3e-439c-9723-573fcca3e1b6)
 
-
+### Template Explorer
+The Template Explorer helps build template strings showing data available to use from [connectors](https://github.com/mattkrins/cdapp/wiki/Connectors), files, template actions and [helpers](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers).\
+![image](https://github.com/mattkrins/cdapp/assets/2367602/28fd275a-e889-4bf9-b95d-3456f32c317d)\
+Only connectors which have been added to the rule are available for use. If you do not see the connector you need, you may need to [add it](https://github.com/mattkrins/cdapp/wiki/Rules#settings).\
+Selecting a connector will show the headers/columns available for use. Select one insert into the field:\
+![image](https://github.com/mattkrins/cdapp/assets/2367602/dc98b357-9315-409c-82d5-3d0f24a41330) 
+![image](https://github.com/mattkrins/cdapp/assets/2367602/fa3f2969-e30e-468c-805c-3fd7e1a8a6d8)\
+Select Files to add an uploaded file. This template will be replaced with the OS directory path to the file.\
+![image](https://github.com/mattkrins/cdapp/assets/2367602/2ade9c30-2982-4821-b25a-488d7eb75b7c)\
+To create more advanced templates, you may want to use a [helper](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers).\
+![image](https://github.com/mattkrins/cdapp/assets/2367602/8a09d70d-36ad-4d51-9e51-6ff622f59aae)
