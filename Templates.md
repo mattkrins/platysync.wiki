@@ -59,5 +59,5 @@ Selecting a connector will show the headers/columns available for use. Select on
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/fa3f2969-e30e-468c-805c-3fd7e1a8a6d8)\
 Select Files to add an uploaded file. This template will be replaced with the OS directory path to the file.\
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/2ade9c30-2982-4821-b25a-488d7eb75b7c)\
-To create more advanced templates, you may want to use a [helper](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers).\
+To create more advanced templates, or format text, you may want to use a [helper](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers).\
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/8a09d70d-36ad-4d51-9e51-6ff622f59aae)
