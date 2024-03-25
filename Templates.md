@@ -1,7 +1,7 @@
 ## About
 Templates are used to build dynamic paths, names, strings, etc. based on the current [connector](https://github.com/mattkrins/cdapp/wiki/Connectors) being consumed.\
 CDAPP uses the [Handlebars](https://handlebarsjs.com/guide/) templating language, and as such any helpers and logic which is provided by Handlebars will be available in CDAPP templates.\
-Most fields, such as in the conditions builder & various actions you will see the following icon:\
+Most fields, such as in the conditions builder & various actions you will see the following icon:
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/225ce252-85ed-491b-ab0e-0d21f1489e68)\
 This icon denotes the field can use the templating language. Clicking on the icon will open the [Template Explorer](https://github.com/mattkrins/cdapp/wiki/Templates#template-explorer).
 
