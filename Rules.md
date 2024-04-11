@@ -1,5 +1,6 @@
 ## About
-Rules iterate over the data provided by connectors. Each row/object/etc is will be evaluated to establish if it should run an action/s.
+Rules iterate over the data provided by connectors.\
+Each row/object/etc is will be evaluated to establish if it should run an action/s.
 
 ## Settings
 #### Primary Data Source & Primary Key
