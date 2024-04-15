@@ -10,3 +10,7 @@ First of all, thank you for showing interest in contributing to CDAPP! All your 
 
 ## npm scripts
 All npm scripts are located at main [package.json](https://github.com/mattkrins/platysync/blob/develop/package.json).
+
+* ``npm start`` Starts the project. Runs client & server start npm scripts in parallel.
+* ``npm build`` Builds a release/compiled version of the project, available in /dist.
+* ``npm run upgrade`` Detect old versions and attempt to upgrade to new version.
