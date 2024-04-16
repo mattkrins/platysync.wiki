@@ -1,7 +1,7 @@
 ## Introduction
 CDAPP is a free, open source application that helps automate workflows which take input data such as CSV files and perform conditional actions based on the data of each row. For more information, see [About CDAPP](https://github.com/mattkrins/cdapp/wiki/About-CDAPP).
 
-This guide assumes you want install the user version of the application, and not the developer version.
+This guide assumes you want install the user version of the application, and not the developer version.\
 If you wish to contribute to the project then check out [this](https://github.com/mattkrins/cdapp/wiki/Contributing) page.
 
 _Note: this project has not been tested in a Linux or Mac environment, only **Windows**._\
