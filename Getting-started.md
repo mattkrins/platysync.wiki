@@ -4,7 +4,8 @@ CDAPP is a free, open source application that helps automate workflows which tak
 This guide assumes you want install the user version of the application, and not the developer version.
 If you wish to contribute to the project then check out [this](https://github.com/mattkrins/cdapp/wiki/Contributing) page.
 
-_Note: this project has not been tested in a Linux or Mac environment, only **Windows**._
+_Note: this project has not been tested in a Linux or Mac environment, only **Windows**._\
+If you encounter any bugs, please submit them as an [issue](https://github.com/mattkrins/platysync/issues).
 
 ## Part 1: Installing
 
