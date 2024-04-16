@@ -11,23 +11,20 @@ If you encounter any bugs, please submit them as an [issue](https://github.com/m
 
 If you do not already have a [node](https://nodejs.org) environment configured, head over to [download](https://nodejs.org/en/download) page and install the latest version (including [npm](https://nodejs.org/en/learn/getting-started/an-introduction-to-the-npm-package-manager)).
 
-PlatySync was developed on `node version 18.18.0` but has been tested on v20 and will likely work on newer versions.
+PlatySync was developed on node version `18.18.0` but has been tested on v20 and will likely work on newer versions.
 
 Download the most recent version of PlatySync from the [releases](https://github.com/mattkrins/platysync/releases) page.\
 Extract the archive whereever you would like PlatySync to be installed and run:
 ```bash
 $ npm install
 ```
-Then, if you would like to install the app as a windows service, run
-```bash
-$ npm run service-install
-```
+Then, if you would like to install the app as a windows service, run `npm run service-install`\
 The Windows service installs via [WinSW](https://github.com/winsw/winsw) and can be [customised](https://github.com/winsw/winsw/blob/v3/docs/xml-config-file.md) via `service.xml` as required.
 
 If you want to serve the application and access it from another device, then you will likely need to allow port `2328` through your firewall.
 
 ## Part 2: Running and Configuring
-If you installed as a windows service, start the service via windows services mmc, or run ``npm run service-start``.
+If you installed as a windows service, start the service via windows services mmc, or run `npm run service-start`.
 Otherwise standard node enviornment rules apply - run:
 ```bash
 $ npm start
