@@ -29,3 +29,12 @@ In the very unusual event you need to delete the key used by PlatySync to encryp
 In Windows, you can find the key via Credential Manager:
 
 ![image](https://github.com/mattkrins/platysync/assets/2367602/9e558b50-d632-4e5e-8d6c-fb87aa17707b)
+
+### Logging
+Logs are located in the the data directory for PlatySync (for windows this will be `%appdata%\platysync`).
+- general.txt\
+General/Generic logs related to software operations.
+- history.txt\
+General/Generic Logs related to rule execution.
+- journal/`schema.rule.datetime`.txt\
+Logs for specific rule executions.
