@@ -25,7 +25,8 @@ Use this setting to manually set the path. Examples:
 * dc=example,dc=com
 * dc=sub,dc=domain,dc=org
 #### Base Organizational Unit
-If you only need access to objects within a specific OU, you can append all paths with this setting. Setting this can significantly reduce rule processing time & reduce the scope of access (and is thus safer). Examples:
+If you only need access to objects within a specific OU, you can append all paths with this setting.\
+Setting this can significantly reduce rule processing time & reduce the scope of access (and is thus safer). Examples:
 * ou=people
 * ou=developers,ou=staff,ou=user
 
