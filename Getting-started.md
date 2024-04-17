@@ -25,7 +25,7 @@ If you want to serve the application and access it from another device, then you
 
 ## Part 2: Running and Configuring
 If you installed as a windows service, start the service via windows services mmc, or run `npm run service-start`.\
-Otherwise standard node enviornment rules apply. Run:
+Otherwise standard node environment rules apply. Run:
 ```bash
 $ npm start
 or
