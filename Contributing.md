@@ -3,7 +3,7 @@ First of all, thank you for showing interest in contributing to PlatySync! All y
 ## Get started
 
 * Fork the [develop](https://github.com/mattkrins/platysync/tree/develop) branch of the repository, then clone or download your fork.
-* Install dependencies with ``npm install``
+* Install dependencies with ``npm install`` in both the root directory **and** `client` directory.
 * Serve the project with ``npm start``
 * Access locally using http://localhost:2328/
 * Build production versions with ``npm build``
