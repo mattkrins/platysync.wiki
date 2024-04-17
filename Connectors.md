@@ -1,10 +1,10 @@
 ## About
-The connectors tab is used to connect cdapp to various data sources.
+The connectors tab is used to connect PlatySync to various data sources.
 Each connector is iterable and can have actions performed on each row/item it exposes.
 For example, you may want to perform a specific action for each row in a CSV document, or for each user in an LDAP directory.
 To automate the creation of active directory user accounts from a CSV document, you would use both the LDAP and CSV connectors.
 
-After you have added one or more connectors, you can start configuring the schema [rules](https://github.com/mattkrins/cdapp/wiki/Rules).
+After you have added one or more connectors, you can start configuring the schema [rules](https://github.com/mattkrins/platysync/wiki/Rules).
 ## LDAP
 This connector supports any ldap source, such as Active Directory or OpenLDAP.
 #### Target URL
@@ -41,7 +41,7 @@ This field is compatible with a [file path](https://github.com/mattkrins/platysy
 ## PROXY
 Some connectors or rule actions may require access to internet resources.\
 This connector enables connectors to run behind a corporate proxy when accessing the internet. Does not yet support https, certificates or any other advanced authentication settings.
-**The [STMC connector](https://github.com/mattkrins/cdapp/wiki/Connectors#stmc) is the only internet resource currently available which may use this.**
+**The [STMC connector](https://github.com/mattkrins/platysync/wiki/Connectors#stmc) is the only internet resource currently available which may use this.**
 #### Target URL
 The proxy server URL. Examples:
 * http://proxy.server:8080
