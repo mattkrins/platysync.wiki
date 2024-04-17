@@ -12,10 +12,10 @@
   </picture>
 </p>
 
-Welcome to the PlatySync documentation wiki!
+### Welcome to the PlatySync documentation wiki!
 
-Get started by reading [Getting started with PlatySync](https://github.com/mattkrins/cdapp/wiki/Getting-started).
+🚀 Get started by reading [Getting started with PlatySync](https://github.com/mattkrins/cdapp/wiki/Getting-started).
 
-To develop or contribute to this project, check out [Contributing](https://github.com/mattkrins/platysync/wiki/Contributing).
+🔧 To develop or contribute to this project, check out [Contributing](https://github.com/mattkrins/platysync/wiki/Contributing).
 
-If you have encountered a bug or need help, head to [Troubleshooting](https://github.com/mattkrins/platysync/wiki/Troubleshooting).
+⁉️ If you have encountered a bug or need help, head to [Troubleshooting](https://github.com/mattkrins/platysync/wiki/Troubleshooting).
