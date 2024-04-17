@@ -21,7 +21,7 @@ $ npm install
 Then, if you would like to install the app as a windows service, run `npm run service-install`\
 The Windows service installs via [WinSW](https://github.com/winsw/winsw) and can be [customised](https://github.com/winsw/winsw/blob/v3/docs/xml-config-file.md) via `service.xml` as required.
 
-If you want to serve the application and access it from another device, then you will likely need to allow port `2328` through your firewall.
+If you want to serve the application and access it from another device, then you will likely need to allow port `2327` through your firewall.
 
 ## Part 2: Running and Configuring
 If you installed as a windows service, start the service via windows services mmc, or run `npm run service-start`.\
