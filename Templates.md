@@ -60,3 +60,11 @@ Select Files to add an uploaded file. This template will be replaced with the OS
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/2ade9c30-2982-4821-b25a-488d7eb75b7c)\
 To create more advanced templates, or format text, you may want to use a [helper](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers).\
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/8a09d70d-36ad-4d51-9e51-6ff622f59aae)
+
+### Files
+The file manager can be used to add static data into PlatySync.
+
+![image](https://github.com/mattkrins/platysync/assets/2367602/89bce9ba-aab8-464f-ac3d-72fb78284c93)
+
+For example, you may want to upload a templated PDF to the file manager.\
+Once a file is updated, you can access it within handlebar templates like such: `{{$file.fileName}}``
