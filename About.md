@@ -1,7 +1,7 @@
 ## About PlatySync
 PlatySync is a free, open source application that helps automate workflows which take input data such as CSV files and perform conditional actions based on the data of each row.
 
-Get started by reading [Getting started with PlatySync](https://github.com/mattkrins/cdapp/wiki/Getting-started).
+Get started by reading [Getting started with PlatySync](https://github.com/mattkrins/platysync/wiki/Getting-started).
 
 ## Technology Stack
 PlatySync was primarily developed in Typescript with the following frameworks and libraries:
