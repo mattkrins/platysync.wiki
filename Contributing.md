@@ -16,5 +16,5 @@ All npm scripts are located at main [package.json](https://github.com/mattkrins/
 * ``npm run upgrade`` Detect old versions and attempt to upgrade to new version.
 
 ## Notes
-- Front-end client is served by vite on port 2328
-- Back-end server is served by fastify on port 2327
+- Front-end client is served by vite on port `2328`
+- Back-end server is served by fastify on port `2327`
