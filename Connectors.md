@@ -38,6 +38,10 @@ Location of the document on the local file system. Examples:
 
 This field is compatible with a [file path](https://github.com/mattkrins/platysync/wiki/Templates#files) template.
 
+## FOLDER
+This connector allows you iterate over files in a system folder and could be used for example, to print all PDFs in a specific folder.\
+Each entry exposes the file name, size and various datestamps.
+
 ## PROXY
 Some connectors or rule actions may require access to internet resources.\
 This connector enables connectors to run behind a corporate proxy when accessing the internet. Does not yet support https, certificates or any other advanced authentication settings.
@@ -52,7 +56,3 @@ If the proxy server requires authentication then you may provide it here. Connec
 ## STMC
 This connector is only available to [TSSP](https://www2.education.vic.gov.au/pal/ict-support-schools/policy) technicians.\
 [Contact](mailto:matthew.krins@education.vic.gov.au) the repository author for support using this connector.
-
-## FOLDER
-This connector allows you iterate over files in a system folder and could be used for example, to print all PDFs in a specific folder.\
-Each entry exposes the file name, size and various datestamps.
