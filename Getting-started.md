@@ -31,7 +31,7 @@ $ npm start
 or
 $ node server.js
 ```
-In your preferred web-browser, navigate to http://localhost:2328 (replacing localhost with the IP of the service if accessing remotely).
+In your preferred web-browser, navigate to `http://localhost:2327` (replacing localhost with the IP of the service if accessing remotely).
 You will be presented with the first run page used to configure the administrator account:
 
 ![image](https://github.com/mattkrins/platysync/assets/2367602/16cd7e19-2024-450b-8721-e27cf6de35ea)
