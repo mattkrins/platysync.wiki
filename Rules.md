@@ -5,7 +5,7 @@ Each row/object/etc is will be evaluated to establish if it should run an action
 ## Settings
 #### Primary Data Source & Primary Key
 Select the [connector](https://github.com/mattkrins/cdapp/wiki/Connectors) which each set of conditions will evaluate and perform actions for.\
-The primary key is used to uniquely identify each row/object. For example, you may want to select use the users.csv connector and the username column as the primary key.
+The primary key is used to uniquely identify each row/object. For example, you may want to select the users connector and the username column as the primary key.
 #### Secondary Data Sources
 If you want to perform actions on another connector, or add additional data to each row/object, then you can add an additional connector here.\
 For example, if you have multiple CSV files for your user data, you could add each and the use column data from each one, so long as they each have a column which can be used to join it to the **primary key**. This is similar to an SQL table join. Example:
