@@ -22,6 +22,13 @@ Not required, but can be helpful identify each row/object in the interface. Defa
 #### Enabled/Disabled
 Enables rule to be run via schedule.\
 **Before you enable/automate a rule, ensure you have thoroughly tested it manually using the run button on the rules page.**
+#### Logging
+- Disabled: No logging will be performed for this rule.
+- Per-execution timestamp: One entry will be recorded on execution of the rule with basic **timestamp** data.
+- Per-execution summary: One entry will be recorded on execution of the rule with a **summary** of action results.
+- Per-execution summary (verbose): One entry will be recorded on execution of the rule with **full list** of action results.
+- Per-entry summary: Many entries will be recorded, one for **every row/item** executed with a summary of actions performed.
+
 
 ## Conditions
 All conditions will be evaluated and must be true for actions to be executed.\
@@ -31,6 +38,8 @@ For example, to run a rule on a specific group of users in your CSV, you may add
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/0838a90a-273c-4a29-b25a-d1f3b76988ff)
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/8820e105-ab00-4d5e-934e-c0bf43edcf98)
 
+There are various conditions/constraints which can be applied:\
+![image](https://github.com/mattkrins/platysync/assets/2367602/16f3252c-01db-4c78-b772-c165c53871fd)\
 Some conditions are only available to specific connectors. For example, security groups for LDAP users.
 
 ## Actions
@@ -50,4 +59,4 @@ You can also use the 'build data template' action to perform advanced data alter
 
 Some actions are only available to specific connectors. For example, creating users in LDAP directories.
 
-Once you have created a rule, you may want to automate running it via a [schedule](https://github.com/mattkrins/platysync/wiki/Schedules).
+Once you have created a rule, you may want to consider automating it via a run [schedule](https://github.com/mattkrins/platysync/wiki/Schedules).
