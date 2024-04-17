@@ -24,8 +24,8 @@ The Windows service installs via [WinSW](https://github.com/winsw/winsw) and can
 If you want to serve the application and access it from another device, then you will likely need to allow port `2328` through your firewall.
 
 ## Part 2: Running and Configuring
-If you installed as a windows service, start the service via windows services mmc, or run `npm run service-start`.
-Otherwise standard node enviornment rules apply - run:
+If you installed as a windows service, start the service via windows services mmc, or run `npm run service-start`.\
+Otherwise standard node enviornment rules apply. Run:
 ```bash
 $ npm start
 or
