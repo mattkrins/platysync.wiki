@@ -17,9 +17,9 @@ You can factory [reset](https://github.com/mattkrins/platysync/wiki/Troubleshoot
 ## Reset PlatySync
 In the event you need to delete existing settings and 'factory reset' PlatySync, these are the instructions for you.
 
-Locate the data directory for PlatySync (for windows this will be `%appdata%\cdapp`) and delete the filed named `database.sqlite`.\
+Locate the data directory for PlatySync (for windows this will be `%appdata%\platysync`) and delete the filed named `database.sqlite`.\
 This file contains application settings used by PlatySync, such as the initial password (encrypted).\
-Application settings are stored separately from the schema configuration files, meaning you should not loose anything important. Force-reload the application in the browser and you should be re-presented with the initial [configuration screen](https://github.com/mattkrins/cdapp/wiki/Getting-started#part-2-running-and-configuring). Set the new password and your schemas should be ready to go. You will also need to re-configure any custom application settings which were reset.
+Application settings are stored separately from the schema configuration files, meaning you should not loose anything important. Force-reload the application in the browser and you should be re-presented with the initial [configuration screen](https://github.com/mattkrins/platysync/wiki/Getting-started#part-2-running-and-configuring). Set the new password and your schemas should be ready to go. You will also need to re-configure any custom application settings which were reset.
 
 ### Reset encryption key
 In the very unusual event you need to delete the key used by PlatySync to encrypt passwords, you will need to locate and delete the PlatySync entry on your platform's credential/keychain store. This key is stored and managed via the [keyring](https://www.npmjs.com/package/@zowe/secrets-for-zowe-sdk) package.
