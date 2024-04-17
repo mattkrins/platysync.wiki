@@ -36,6 +36,8 @@ Location of the document on the local file system. Examples:
 * D:/users/all-users.csv
 * C:/data.txt
 
+This field is compatible with a [file path](https://github.com/mattkrins/platysync/wiki/Templates#files) template.
+
 ## PROXY
 Some connectors or rule actions may require access to internet resources.\
 This connector enables connectors to run behind a corporate proxy when accessing the internet. Does not yet support https, certificates or any other advanced authentication settings.
