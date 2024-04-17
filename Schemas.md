@@ -3,7 +3,8 @@ Each schema can have many connectors and many rules. This is useful if you want 
 To create you first schema, use the plus button the sidebar:
 
 ![image](https://github.com/mattkrins/platysync/assets/2367602/51979b3a-e732-4d41-8fb0-3dbd6f4d65bf)\
-![image](https://github.com/mattkrins/platysync/assets/2367602/2d6024a4-849d-4dcb-a3cb-22103014c5cb)
+![image](https://github.com/mattkrins/platysync/assets/2367602/2d6024a4-849d-4dcb-a3cb-22103014c5cb)\
+![image](https://github.com/mattkrins/platysync/assets/2367602/914c2436-58ba-4ec6-86b6-e92d66070059)
 
 
 Provide a name and hit create. After you have a schema, you will need to add [connectors](https://github.com/mattkrins/cdapp/wiki/Connectors).
