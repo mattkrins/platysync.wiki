@@ -1,8 +1,8 @@
 ## Introduction
-PlatySync is a free, open source application that helps automate workflows which take input data such as CSV files and perform conditional actions based on the data of each row. For more information, see [About PlatySync](https://github.com/mattkrins/cdapp/wiki/About).
+PlatySync is a free, open source application that helps automate workflows which take input data such as CSV files and perform conditional actions based on the data of each row. For more information, see [About PlatySync](https://github.com/mattkrins/platysync/wiki/About).
 
 This guide assumes you want install the user version of the application, and not the developer version.\
-If you wish to contribute to the project then check out [this](https://github.com/mattkrins/cdapp/wiki/Contributing) page.
+If you wish to contribute to the project then check out [this](https://github.com/mattkrins/platysync/wiki/Contributing) page.
 
 _Note: this project has not been tested in a Linux or Mac environment, only **Windows**._\
 If you encounter any bugs, please submit them as an [issue](https://github.com/mattkrins/platysync/issues).
@@ -34,10 +34,10 @@ $ node server.js
 In your preferred web-browser, navigate to http://localhost:2328 (replacing localhost with the IP of the service if accessing remotely).
 You will be presented with the first run page used to configure the administrator account:
 
-![image](https://github.com/mattkrins/cdapp/assets/2367602/16cd7e19-2024-450b-8721-e27cf6de35ea)
+![image](https://github.com/mattkrins/platysync/assets/2367602/16cd7e19-2024-450b-8721-e27cf6de35ea)
 
 Configure the username and password for the initial administrator / default account to login. You can add more users later.
 
 The PlatySync application is now configured and ready for use. General application settings can be found on the settings tab.
 
-Next up, learn how to create an application [schema](https://github.com/mattkrins/cdapp/wiki/Schemas).
+Next up, learn how to create an application [schema](https://github.com/mattkrins/platysync/wiki/Schemas).
