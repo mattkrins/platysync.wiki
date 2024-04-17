@@ -12,7 +12,8 @@ Force the app to reload your session by logging back in.
 This button will clear the schema cache loaded on the server and reload the page.
 4. Reset PlatySync\
 You can factory [reset](https://github.com/mattkrins/platysync/wiki/Troubleshooting#reset-platysync) settings if all else fails.
-5. Submit a bug report via github [issues](https://github.com/mattkrins/platysync/issues)
+5. Submit a bug report via github [issues](https://github.com/mattkrins/platysync/issues)\
+Don't forget to include any relevant [logs](https://github.com/mattkrins/platysync/wiki/Troubleshooting#logging).
 
 ## Reset PlatySync
 In the event you need to delete existing settings and 'factory reset' PlatySync, these are the instructions for you.
