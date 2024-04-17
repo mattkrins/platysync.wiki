@@ -10,13 +10,18 @@ The primary key is used to uniquely identify each row/object. For example, you m
 If you want to perform actions on another connector, or add additional data to each row/object, then you can add an additional connector here.\
 For example, if you have multiple CSV files for your user data, you could add each and the use column data from each one, so long as they each have a column which can be used to join it to the **primary key**. This is similar to an SQL table join. Example:
 
-![image](https://github.com/mattkrins/cdapp/assets/2367602/3558413b-3973-4f62-8746-79e78ca35842)
+![image](https://github.com/mattkrins/platysync/assets/2367602/c9ce02b8-d6ac-4ff9-9daf-bdf4fc76b5b7)
+
+
+Additionally, each secondary connector can be individually configured:\
+![image](https://github.com/mattkrins/platysync/assets/2367602/c4b03f3c-8fa4-4a48-a61b-ba0830652125)\
+Some types of connectors will have additional options available to configure on this screen.
 
 #### Entry Display Name
 Not required, but can be helpful identify each row/object in the interface. Defaults to the primary key.
 #### Enabled/Disabled
-Enables rule to be run via the dashboard and via schedules.\
-Before you enable a rule, ensure you have thoroughly tested it manually using the run button on the rules page.
+Enables rule to be run via schedule.\
+**Before you enable/automate a rule, ensure you have thoroughly tested it manually using the run button on the rules page.**
 
 ## Conditions
 All conditions will be evaluated and must be true for actions to be executed.\
@@ -44,3 +49,5 @@ You can also use the 'build data template' action to perform advanced data alter
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/a5a193b6-463f-4039-a72c-698c982865fe)
 
 Some actions are only available to specific connectors. For example, creating users in LDAP directories.
+
+Once you have created a rule, you may want to automate running it via a [schedule](https://github.com/mattkrins/platysync/wiki/Schedules).
