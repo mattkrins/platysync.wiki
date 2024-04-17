@@ -4,7 +4,7 @@ Each row/object/etc is will be evaluated to establish if it should run an action
 
 ## Settings
 #### Primary Data Source & Primary Key
-Select the [connector](https://github.com/mattkrins/cdapp/wiki/Connectors) which each set of conditions will evaluate and perform actions for.\
+Select the [connector](https://github.com/mattkrins/platysync/wiki/Connectors) which each set of conditions will evaluate and perform actions for.\
 The primary key is used to uniquely identify each row/object. For example, you may want to select the users connector and the username column as the primary key.
 #### Secondary Data Sources
 If you want to perform actions on another connector, or add additional data to each row/object, then you can add an additional connector here.\
@@ -34,9 +34,9 @@ Enables rule to be run via schedule.\
 All conditions will be evaluated and must be true for actions to be executed.\
 For example, to run a rule on a specific group of users in your CSV, you may add the following condition:
 
-![image](https://github.com/mattkrins/cdapp/assets/2367602/265d5fd9-8448-453c-9a2d-39510008e20e)
-![image](https://github.com/mattkrins/cdapp/assets/2367602/0838a90a-273c-4a29-b25a-d1f3b76988ff)
-![image](https://github.com/mattkrins/cdapp/assets/2367602/8820e105-ab00-4d5e-934e-c0bf43edcf98)
+![image](https://github.com/mattkrins/platysync/assets/2367602/265d5fd9-8448-453c-9a2d-39510008e20e)
+![image](https://github.com/mattkrins/platysync/assets/2367602/0838a90a-273c-4a29-b25a-d1f3b76988ff)
+![image](https://github.com/mattkrins/platysync/assets/2367602/8820e105-ab00-4d5e-934e-c0bf43edcf98)
 
 There are various conditions/constraints which can be applied:\
 ![image](https://github.com/mattkrins/platysync/assets/2367602/16f3252c-01db-4c78-b772-c165c53871fd)\
@@ -48,14 +48,14 @@ Once all rule conditions are met, you can perform a one or many actions when:
 * For each row/object: Run iteratively for each row/object that met the conditions of the rule
 * The rule is about to finish: Run once
 
-![image](https://github.com/mattkrins/cdapp/assets/2367602/c9c0b404-bd6c-4c1c-8f00-49a197f5820d)
+![image](https://github.com/mattkrins/platysync/assets/2367602/c9c0b404-bd6c-4c1c-8f00-49a197f5820d)
 
 
 Actions can move files, copy folders, print templated PDF documents, etc.\
-For actions which run each row/object you can use the [templating](https://github.com/mattkrins/cdapp/wiki/Templates) system to construct dynamic strings.\
+For actions which run each row/object you can use the [templating](https://github.com/mattkrins/platysync/wiki/Templates) system to construct dynamic strings.\
 You can also use the 'build data template' action to perform advanced data alterations before running actions further down the queue.
 
-![image](https://github.com/mattkrins/cdapp/assets/2367602/a5a193b6-463f-4039-a72c-698c982865fe)
+![image](https://github.com/mattkrins/platysync/assets/2367602/a5a193b6-463f-4039-a72c-698c982865fe)
 
 Some actions are only available to specific connectors. For example, creating users in LDAP directories.
 
