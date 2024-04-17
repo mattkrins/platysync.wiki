@@ -37,7 +37,7 @@ Location of the document on the local file system. Examples:
 
 ## PROXY
 Some connectors or rule actions may require access to internet resources.\
-This connector enables cdapp to run behind a corporate proxy when accessing the internet. Does not yet support https, certificates or any other advanced authentication settings.
+This connector enables connectors to run behind a corporate proxy when accessing the internet. Does not yet support https, certificates or any other advanced authentication settings.
 **The [STMC connector](https://github.com/mattkrins/cdapp/wiki/Connectors#stmc) is the only internet resource currently available which may use this.**
 #### Target URL
 The proxy server URL. Examples:
@@ -48,4 +48,4 @@ If the proxy server requires authentication then you may provide it here. Connec
 
 ## STMC
 This connector is only available to [TSSP](https://www2.education.vic.gov.au/pal/ict-support-schools/policy) technicians.\
-Contact the repository author for support using this connector.
+[Contact](mailto:matthew.krins@education.vic.gov.au) the repository author for support using this connector.
