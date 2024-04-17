@@ -3,6 +3,8 @@ The Schedules tab can be used to run rules via a schedule, or when a file change
 
 ![image](https://github.com/mattkrins/platysync/assets/2367602/c21139ba-cc3a-4af3-bf20-8351feb1740a)
 
+**Extensive testing should be conducted on rule/s before being scheduled to automatically run.**
+
 #### Target Schema
 Schema which rules belong to.
 #### Rules
