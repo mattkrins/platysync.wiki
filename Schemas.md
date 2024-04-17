@@ -7,12 +7,12 @@ To create you first schema, use the plus button the sidebar:
 ![image](https://github.com/mattkrins/platysync/assets/2367602/914c2436-58ba-4ec6-86b6-e92d66070059)
 
 
-Provide a name and hit create. After you have a schema, you will need to add [connectors](https://github.com/mattkrins/cdapp/wiki/Connectors).
+Provide a name and hit create. After you have a schema, you will need to add [connectors](https://github.com/mattkrins/platysync/wiki/Connectors).
 
 ### Import/Export
 Via the schema tab you can import an exported schemas configuration, or configure schema and export if required.
 
-![image](https://github.com/mattkrins/cdapp/assets/2367602/6f7f8e38-b7e2-483d-8518-1450bb205ab4)
+![image](https://github.com/mattkrins/platysync/assets/2367602/6f7f8e38-b7e2-483d-8518-1450bb205ab4)
 
 ### Other Settings
 You may also change the name of the schema from this page.
