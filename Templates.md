@@ -50,7 +50,7 @@ To dynamically enter data from your entry/connector, create a new form field and
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/c32958b2-1e3e-439c-9723-573fcca3e1b6)
 
 ### Template Explorer
-The Template Explorer helps build template strings showing data available to use from [connectors](https://github.com/mattkrins/cdapp/wiki/Connectors), files, [actions](https://github.com/mattkrins/cdapp/wiki/Rules#actions) and [helpers](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers).\
+The Template Explorer helps build template strings showing data available to use from [connectors](https://github.com/mattkrins/cdapp/wiki/Connectors), [files](https://github.com/mattkrins/platysync/wiki/Templates#files), [actions](https://github.com/mattkrins/cdapp/wiki/Rules#actions) and [helpers](https://github.com/mattkrins/cdapp/wiki/Templates#custom-helpers).\
 ![image](https://github.com/mattkrins/cdapp/assets/2367602/28fd275a-e889-4bf9-b95d-3456f32c317d)\
 Only connectors which have been added to the rule will be shown. If you do not see a connector, you may need to [add it](https://github.com/mattkrins/cdapp/wiki/Rules#settings).\
 Selecting a connector will show the headers/columns available for use. Select one insert into the field:\
@@ -66,5 +66,5 @@ The file manager can be used to add static data into PlatySync.
 
 ![image](https://github.com/mattkrins/platysync/assets/2367602/89bce9ba-aab8-464f-ac3d-72fb78284c93)
 
-For example, you may want to upload a templated PDF to the file manager.\
+For example, you may want to upload a [templated PDF](https://github.com/mattkrins/platysync/wiki/Templates#pdf-templates) to the file manager.\
 Once a file is updated, you can access it within handlebar templates like such: `{{$file.fileName}}``
