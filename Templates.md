@@ -67,4 +67,4 @@ The file manager can be used to add static data into PlatySync.
 ![image](https://github.com/mattkrins/platysync/assets/2367602/89bce9ba-aab8-464f-ac3d-72fb78284c93)
 
 For example, you may want to upload a [templated PDF](https://github.com/mattkrins/platysync/wiki/Templates#pdf-templates) to the file manager.\
-Once a file is updated, you can access it within handlebar templates like such: `{{$file.fileName}}``
+Once a file is updated, you can access it within handlebar templates like such: `{{$file.fileName}}`
