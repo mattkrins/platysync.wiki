@@ -2,7 +2,7 @@
 The connectors tab is used to connect cdapp to various data sources.
 Each connector is iterable and can have actions performed on each row/item it exposes.
 For example, you may want to perform a specific action for each row in a CSV document, or for each user in an LDAP directory.
-To automate the creation of active directory user accounts from a CSV document, you would use both the LDAP and CSV connectors.\
+To automate the creation of active directory user accounts from a CSV document, you would use both the LDAP and CSV connectors.
 
 After you have added one or more connectors, you can start configuring the schema [rules](https://github.com/mattkrins/cdapp/wiki/Rules).
 ## LDAP
