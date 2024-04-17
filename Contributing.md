@@ -6,13 +6,13 @@ First of all, thank you for showing interest in contributing to PlatySync! All y
 * Install dependencies with ``npm install`` in both the root directory **and** `client` directory.
 * Serve the project with ``npm start``
 * Access locally using `http://localhost:2328`
-* Build production versions with ``npm build``
+* Build production versions with ``npm run build``
 
 ## npm scripts
 All npm scripts are located at main [package.json](https://github.com/mattkrins/platysync/blob/develop/package.json).
 
 * ``npm start`` Starts the project. Runs client & server start npm scripts in parallel.
-* ``npm build`` Builds a release/compiled version of the project, available in /dist.
+* ``npm run build`` Builds a release/compiled version of the project, available in /dist.
 * ``npm run upgrade`` Detect old versions and attempt to upgrade to new version.
 
 ## Notes
