@@ -10,8 +10,9 @@ Force the app to reload your session by logging back in.
 3. Use the Clear Cache option located on the settings screen\
 ![image](https://github.com/mattkrins/platysync/assets/2367602/268ff7d9-7594-4894-9805-f0f390422e8f)\
 This button will clear the schema cache loaded on the server and reload the page.
-4. [Reset PlatySync](https://github.com/mattkrins/platysync/wiki/Troubleshooting#reset-platysync)
-5. Submit a [github issue](https://github.com/mattkrins/platysync/issues)
+4. Reset PlatySync\
+You can factory [reset](https://github.com/mattkrins/platysync/wiki/Troubleshooting#reset-platysync) settings if all else fails.
+5. Submit a bug report via github [issues](https://github.com/mattkrins/platysync/issues)
 
 ## Reset PlatySync
 In the event you need to delete existing settings and 'factory reset' PlatySync, these are the instructions for you.
@@ -21,7 +22,10 @@ This file contains application settings used by PlatySync, such as the initial p
 Application settings are stored separately from the schema configuration files, meaning you should not loose anything important. Force-reload the application in the browser and you should be re-presented with the initial [configuration screen](https://github.com/mattkrins/cdapp/wiki/Getting-started#part-2-running-and-configuring). Set the new password and your schemas should be ready to go. You will also need to re-configure any custom application settings which were reset.
 
 ### Reset encryption key
-In the very unusual event you need to delete the key used by PlatySync to encrypt passwords, you will need to locate and delete the PlatySync entry on your platform's credential/keychain store. This key is stored and managed via the [keyring](https://www.npmjs.com/package/@zowe/secrets-for-zowe-sdk) package.\
-In Windows, you can find it via the Credential Manager:
+In the very unusual event you need to delete the key used by PlatySync to encrypt passwords, you will need to locate and delete the PlatySync entry on your platform's credential/keychain store. This key is stored and managed via the [keyring](https://www.npmjs.com/package/@zowe/secrets-for-zowe-sdk) package.
+
+**Warning: deleting this key will make make login impossible without deleting the sqlite database.**
+
+In Windows, you can find the key via Credential Manager:
 
 ![image](https://github.com/mattkrins/platysync/assets/2367602/9e558b50-d632-4e5e-8d6c-fb87aa17707b)
