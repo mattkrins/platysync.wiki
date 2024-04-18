@@ -10,9 +10,11 @@ Force the app to reload your session by logging back in.
 3. Use the Clear Cache option located on the settings screen\
 ![image](https://github.com/mattkrins/platysync/assets/2367602/268ff7d9-7594-4894-9805-f0f390422e8f)\
 This button will clear the schema cache loaded on the server and reload the page.
-4. Reset PlatySync\
+4. Download the latest [release](https://github.com/mattkrins/platysync/releases)\
+The bug/issue you are experiencing may have already been fixed in a new version.
+5. Reset PlatySync\
 You can factory [reset](https://github.com/mattkrins/platysync/wiki/Troubleshooting#reset-platysync) settings if all else fails.
-5. Submit a bug report via github [issues](https://github.com/mattkrins/platysync/issues)\
+6. Submit a bug report via github [issues](https://github.com/mattkrins/platysync/issues)\
 Don't forget to include any relevant [logs](https://github.com/mattkrins/platysync/wiki/Troubleshooting#logging).
 
 ## Reset PlatySync
