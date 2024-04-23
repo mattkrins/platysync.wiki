@@ -1,4 +1,8 @@
 If you are getting errors or need support this is the page for you.
+## Trouble Installing
+### Corporate Proxy
+PlatySync is built with NodeJS libraries, so if you are behind a corporate proxy and run into an error while running `npm install`, it is likely that npm can't reach the internet. You may need to set the http and https variables in the [npm config file](https://medium.com/@d_dhana/working-with-npm-behind-network-proxy-444ced82a3).
+
 ## Forgot Password
 If you have forgotten or lost the password you login with, or the one used to initially to set up, you will need to [reset PlatySync](https://github.com/mattkrins/platysync/wiki/Troubleshooting#reset-platysync).
 ## Bugs
@@ -41,7 +45,3 @@ General/Generic logs related to software operations.
 General/Generic Logs related to rule execution.
 - journal/`schema.rule.datetime`.txt\
 Logs for specific rule executions.
-
-## Trouble Installing
-### Corporate Proxy
-PlatySync is built with NodeJS libraries, so if you are behind a corporate proxy and run into an error while running `npm install`, it is likely that npm can't reach the internet. You may need to set the http and https variables in the [npm config file](https://medium.com/@d_dhana/working-with-npm-behind-network-proxy-444ced82a3).
