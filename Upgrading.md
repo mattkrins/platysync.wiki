@@ -6,6 +6,7 @@ Open the latest release version tag and read the release notes. If any additiona
 Download the latest release zip.\
 If you were running PlatySync as a windows service, you will need to uninstall the service with `npm run service-uninstall`.\
 Delete everything (keep node_modules to save bandwidth) in the old installation directory and replace with the contents of the downloaded release zip.\
-Run `npm install` in the installation directory and the new version should be ready to go. Run `npm run service-install` where needed.
+Run `npm install` in the installation directory and the new version should be ready to go.\
+Run `npm run service-install` where needed.
 
 If you encounter any problems, check out [this](https://github.com/mattkrins/platysync/wiki/Troubleshooting) page.
