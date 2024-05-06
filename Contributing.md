@@ -1,4 +1,5 @@
-First of all, thank you for showing interest in contributing to PlatySync! All your contributions are extremely valuable to the project!
+First of all, thank you for showing interest in contributing to PlatySync!\
+All your contributions are extremely valuable to the project!
 
 ## Get started
 
