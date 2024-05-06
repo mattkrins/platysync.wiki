@@ -13,8 +13,14 @@ All npm scripts are located at main [package.json](https://github.com/mattkrins/
 
 * ``npm start`` Starts the project. Runs client & server start npm scripts in parallel.
 * ``npm run build`` Builds a release/compiled version of the project, available in /dist.
-* ``npm run upgrade`` Detect old versions and attempt to upgrade to new version.
+* ``npm test`` Run project tests
 
-## Notes
+
+## Access
 - Front-end client is served by vite on port `2328`
 - Back-end server is served by fastify on port `2327`
+
+## Testing
+This project uses the [Vitest](https://vitest.dev/) testing library.\
+Many of the tests rely on existing assumptions, such as there being an existing user, schema, connector, rule, etc.\
+Due to the nature of how file-locking works and for the sake of speed, tests have been written such to await other tests completion.
