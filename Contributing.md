@@ -8,14 +8,14 @@ All your contributions are extremely valuable to the project!
 * Serve the project with ``npm start``
 * Access locally using `http://localhost:2328`
 * Build production versions with ``npm run build``
+* [Test](https://github.com/mattkrins/platysync/wiki/Contributing#testing) the project with ``npm test``
 
 ## npm scripts
 All npm scripts are located at main [package.json](https://github.com/mattkrins/platysync/blob/develop/package.json).
 
 * ``npm start`` Starts the project. Runs client & server start npm scripts in parallel.
 * ``npm run build`` Builds a release/compiled version of the project, available in /dist.
-* ``npm test`` Run project tests
-
+* ``npm run test`` Run project tests
 
 ## Access
 - Front-end client is served by vite on port `2328`
