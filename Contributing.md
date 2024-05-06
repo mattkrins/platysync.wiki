@@ -23,5 +23,5 @@ All npm scripts are located at main [package.json](https://github.com/mattkrins/
 
 ## Testing
 This project uses the [Vitest](https://vitest.dev/) testing library.\
-Many of the tests rely on existing assumptions, such as there being an existing user, schema, connector, rule, etc.\
+Many of the tests rely on underlying assumptions, such as there being an existing user, schema, connector, rule, etc.\
 Due to the nature of how file-locking works and for the sake of speed, tests have been written such to await other tests completion.
