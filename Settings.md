@@ -14,5 +14,6 @@ Sets the level of which [logs](https://github.com/mattkrins/platysync/wiki/Troub
 The directory containing application schema files. Default location is `%appdata%/platysync/schemas`
 
 #### Enable Run/Command Action
-Enables action which can [execute](https://nodejs.org/api/child_process.html#child_processexeccommand-options-callback) arbitrary system processes/commands. Must be set manually via the settings.yaml file by adding `enableRun: true`\
+Enables action which can [execute](https://nodejs.org/api/child_process.html#child_processexeccommand-options-callback) arbitrary system processes/commands.\
+Must be set manually via the settings.yaml file by adding `enableRun: true`\
 **WARNING**: Enabling this setting can potentially introduce an [arbitrary code execution](https://en.wikipedia.org/wiki/Arbitrary_code_execution) exploit on your network.
