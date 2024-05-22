@@ -38,10 +38,10 @@ In Windows, you can find the key via Credential Manager:
 ![image](https://github.com/mattkrins/platysync/assets/2367602/9e558b50-d632-4e5e-8d6c-fb87aa17707b)
 
 ### Logging
-Logs are located in the the data directory for PlatySync (for windows this will be `%appdata%\platysync`).
+There is a Log browser available via the sidebar.
+![image](https://github.com/mattkrins/platysync/assets/2367602/85b6e32d-0113-443b-ab4e-aa1eb283c451)
+For additional data, actual log files are located in the the data directory for PlatySync (for windows this will be `%appdata%\platysync`).
 - general.txt\
-General/Generic logs related to software operations.
+Logs related to general/generic software operations.
 - history.txt\
-General/Generic Logs related to rule execution.
-- journal/`schema.rule.datetime`.txt\
-Logs for specific rule executions.
+Logs related to scheduling, rule evaluation and execution.
