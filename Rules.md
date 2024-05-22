@@ -23,12 +23,8 @@ Not required, but can be helpful identify each row/object in the interface. Defa
 Enables rule to be run via schedule.\
 **Before you enable/automate a rule, ensure you have thoroughly tested it manually using the run button on the rules page.**
 #### Logging
-- Disabled: No logging will be performed for this rule.
-- Per-execution timestamp: One entry will be recorded on execution of the rule with basic **timestamp** data.
-- Per-execution summary: One entry will be recorded on execution of the rule with a **summary** of action results.
-- Per-execution summary (verbose): One entry will be recorded on execution of the rule with **full list** of action results.
-- Per-entry summary: Many entries will be recorded, one for **every row/item** executed with a summary of actions performed.
-
+- Disabled: No detailed logging will be performed for this rule.
+- Enabled: A detailed log will be kept for this rule, accessible via the Log Browser tab.
 
 ## Conditions
 All conditions will be evaluated and must be true for actions to be executed.\
