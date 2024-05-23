@@ -13,19 +13,26 @@ Sets the level of which [logs](https://github.com/mattkrins/platysync/wiki/Troub
 #### Schema Location
 The directory containing application schema files. Default location is `%appdata%/platysync/schemas`
 
+## Additional Settings
+These settings can not be configured by the GUI, but must instead be set in `settings.yaml`.
+
 #### Enable Run/Command Action
 Enables action which can [execute](https://nodejs.org/api/child_process.html#child_processexeccommand-options-callback) arbitrary system processes/commands.\
-Must be set manually via the `settings.yaml` file by adding `enableRun: true`\
-**WARNING**: Enabling this setting can potentially introduce an [arbitrary code execution](https://en.wikipedia.org/wiki/Arbitrary_code_execution) exploit on your network.
+Must be set manually by adding `enableRun: true`\
+**WARNING**: Enabling this setting can potentially introduce an [arbitrary code execution](https://en.wikipedia.org/wiki/Arbitrary_code_execution) exploit on your network.\
+Default: `false`
 
-## Additional Settings
+### Log Data Redactions
+Some data you may not want to be recorded in logs, such as passwords. This is a list of keys to be redacted from logged data.\
+Default: `password, secret, key, token, code, unicodePwd`
 
 ### Server port
-The PlatySync server port can be configured via the `settings.yaml` file by changing the `port` number. The Default port is `2327`.
+Changes the port which the PlatySync server listens on.\
+Default: `2327`
 
-### HTTPS
-You can enable HTTPS / Encryption on the server by placing the `https.crt` and `https.key` files in the `%appdata%/platysync` directory.
+### Server Host
+Changes the host/interface which the PlatySync server listens on.\
+Default: `0.0.0.0` (all interfaces).
 
-### Host / Interface
-By default PlatySync listens to host `0.0.0.0` (all interfaces).\
-The listen host/interface can be configured via the `settings.yaml` file by changing the `host` string.
+### HTTPS/SSL
+You can enable HTTPS/SLL on the server by placing `https.crt` and `https.key` files in the `%appdata%/platysync` directory.
