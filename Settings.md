@@ -23,7 +23,7 @@ Must be set manually by adding `enableRun: true`\
 Default: `false`
 
 ### Log Redactions
-Some data you may not want to be recorded in logs, such as passwords. This is a list of keys to be redacted from logged data.\
+Some data you may not want to be recorded in logs such as passwords. This is a list of keys to be redacted.\
 Default: `password, secret, key, token, code, unicodePwd`
 
 ### Server port
