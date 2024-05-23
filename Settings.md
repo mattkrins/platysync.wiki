@@ -22,7 +22,7 @@ Must be set manually by adding `enableRun: true`\
 **WARNING**: Enabling this setting can potentially introduce an [arbitrary code execution](https://en.wikipedia.org/wiki/Arbitrary_code_execution) exploit on your network.\
 Default: `false`
 
-### Log Data Redactions
+### Log Redactions
 Some data you may not want to be recorded in logs, such as passwords. This is a list of keys to be redacted from logged data.\
 Default: `password, secret, key, token, code, unicodePwd`
 
