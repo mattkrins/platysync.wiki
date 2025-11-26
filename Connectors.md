@@ -57,3 +57,7 @@ If the proxy server requires authentication then you may provide it here. Connec
 ## STMC
 This connector is only available to [TSSP](https://www2.education.vic.gov.au/pal/ict-support-schools/policy) technicians.\
 [Contact](mailto:matthew.krins@education.vic.gov.au) the repository author for support using this connector.
+
+***
+
+Next up, learn how to add [rules](https://github.com/mattkrins/platysync/wiki/Rules).
