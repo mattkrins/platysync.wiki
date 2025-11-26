@@ -16,3 +16,6 @@ Via the schema tab you can import an exported schemas configuration, or configur
 
 ### Other Settings
 You may also change the name of the schema from this page.
+
+
+Next up, learn how to [add connectors](https://github.com/mattkrins/platysync/wiki/Connectors).
