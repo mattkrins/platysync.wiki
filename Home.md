@@ -14,8 +14,12 @@
 
 ### Welcome to the PlatySync documentation wiki!
 
+
 🚀 Get started by reading [Getting started with PlatySync](https://github.com/mattkrins/platysync/wiki/Getting-started).
 
 🔧 To develop or contribute to this project, check out [Contributing](https://github.com/mattkrins/platysync/wiki/Contributing).
 
 ⁉️ If you have encountered a bug or need help, head to [Troubleshooting](https://github.com/mattkrins/platysync/wiki/Troubleshooting).
+
+# WARNING: This is documentation for v0.05
+**Most of the high-level concepts remain the same, but the interface will have changed and functionality has moved around and improved since.**
